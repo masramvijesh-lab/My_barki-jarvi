@@ -1,0 +1,9 @@
+<resources>
+    <color name="bg">#FF050B14</color>
+    <color name="panel">#1A00E5FF</color>
+    <color name="cyan">#FF00E5FF</color>
+    <color name="amber">#FFFFB300</color>
+    <color name="text_primary">#FFE0F7FA</color>
+    <color name="text_dim">#FF7FA7B0</color>
+    <color name="ic_background">#FF050B14</color>
+</resources>
